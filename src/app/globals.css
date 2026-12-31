@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #1d4ed8;
+  --brand-primary-hover: color-mix(in srgb, var(--brand-primary) 86%, black);
+  --brand-primary-soft: color-mix(in srgb, var(--brand-primary) 10%, white);
+  --brand-primary-border: color-mix(in srgb, var(--brand-primary) 28%, white);
+}
+
+html,
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.brand-bg {
+  background-color: var(--brand-primary);
+}
+
+.brand-bg:hover {
+  background-color: var(--brand-primary-hover);
+}
+
+.brand-text {
+  color: var(--brand-primary);
+}
+
+.brand-soft-bg {
+  background-color: var(--brand-primary-soft);
+}
+
+.brand-border {
+  border-color: var(--brand-primary);
+}
+
+.brand-soft-border {
+  border-color: var(--brand-primary-border);
+}
+
+.brand-ring:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+.option-card {
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease,
+    box-shadow 150ms ease,
+    transform 150ms ease;
+}
+
+.option-card:hover {
+  border-color: var(--brand-primary);
+  background-color: var(--brand-primary-soft);
+}
+
+.option-card:active {
+  transform: scale(0.99);
+}
